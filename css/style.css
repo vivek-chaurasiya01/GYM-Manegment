@@ -1,0 +1,404 @@
+*{
+    margin: 0px;
+    padding: 0px;
+
+}
+.navbar21 ul li a{
+    font-size: 20px;
+    font-weight: 600;
+    color: #060f4d;
+}
+
+
+.navbutton button a{
+     background-image: linear-gradient(to right, #4a9c46, #3db138, #40d954, #5cc044, #4b9f45);
+      color: aliceblue;
+}
+
+
+
+.navbutton button{
+ font-weight: 600;
+ font-size: 17px;
+}
+.container-fluid2{
+    background-color: #306598;
+}
+.text{
+    color:#FFFF;
+    margin: 0px 10px 15px 10px;
+    /* margin-left: 70px; */
+    font-weight: 400;
+}
+.inputbtn input{
+    padding: 7px 20px;
+    width: 90%;
+    /* margin-left: 70px */
+}
+.buttonbtn3{
+    padding: 10px 10px;
+    font: 15px ;
+    background-image: linear-gradient(to right, #4a9c46, #3db138, #40d954, #5cc044, #4b9f45);
+    color: #FFFFFF;
+    border: 1px solid black;
+    /* margin-left: 70px; */
+    width: 90%;
+
+
+}
+
+
+ /* chek the c.ode  */
+ /* .slidermain2{
+    width: 30px;
+ } */
+.tab1{
+    font-size: 65px;
+    font-weight: 600;
+    font-style: italic;
+    color:  black;
+}
+.tab2{
+    font-size: 19px;
+    font-weight: 500;
+    font-style: italic;
+    color: black;
+}
+.tabniche1 h1{
+    font-size: 60px;
+    font-weight: 600;
+    color: #FFFFFF;
+    font-style: italic;
+}
+.tabniche1 p{
+    font-size: 20px;
+    font-style: initial;
+    color: #FFFFFF;
+}
+.tab0{
+    background-color: #00262B;
+}
+.tabniche1 button{
+    background-image: linear-gradient(to right, #4a9c46, #3db138, #40d954, #5cc044, #4b9f45);
+     width: 20%;
+     height: 40px;
+     margin-left: 50px;
+     margin-top: 10px;
+}
+.tabbtn2 ul li {
+     width:  25%;
+     
+}
+.tabbtn2 ul li button{
+    color: #FFFFFF;
+     width: 104%;
+     height: 50px;
+      background-color: gray;
+     font-size: 20px;
+     font-weight: 400;
+}
+.tabbtn2 ul li button:hover{
+    color:  black;
+  
+}
+
+
+.tabfrist  p{
+ font-size: 20px;
+ font-weight: 500;
+ color: black;
+ padding-top: 25px;
+}
+.tabfrist ul li {
+    width: 100%;
+    font-size: 18px;
+    color: black;
+    font-weight: 500;
+
+
+}
+.tabfrist button{
+     border-radius: 30px;
+     color: white;
+     margin-left: 10%;
+}
+.tabfrist2 p{
+  font-size: 25px;
+  font-weight: 500;
+  color: black;
+  padding-bottom: 20px;
+}
+.tabfrist2 button{
+    border-radius: 5px;
+     color: white;
+   border: 1px solid black;
+   margin-top: 36px;
+     /* margin-left: 10%;  */
+}
+.course1{
+    color: #00262B  ;
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    /* font-style: italic; */
+}
+.cource-niche h3{
+ font-size: 50px;
+ font-weight: 550;
+ font-style: italic;
+ color: #00262B  ;
+}
+.cource-niche p {
+ font-size: 80px;
+ font-weight: 650;
+ font-style: italic;
+ color: #00262B  ;
+}
+.cource-niche2{
+    border: 1px solid black;
+    padding: 16px;
+}
+.cource-niche2 h3{
+     color:  black;
+     font-size: 26px;
+}
+.cource-niche2 h4{
+    color:  black;
+    font-size: 20px;
+}
+.cource-niche2 img{
+    width:60px;
+
+}
+.cource-niche2 hr {
+ border: 5px solid black;
+}
+
+.employe1{
+    background-image: linear-gradient(4deg, #00262b 11.47%, #1f453d 91.97%);
+
+}
+.employe1 h2{
+    color: #FFFFFF;
+    font-size: 60px;
+    font-weight: 600;
+    font-style: italic;
+}
+.employe1  h6{
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 15px;
+    
+}
+.employe1 p{
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 500;
+    margin-top: 15px;
+}
+.employe1 button{
+ border-radius: 80px;
+ margin-top: 25px;
+ margin-bottom: 40px;
+ height: 50px;
+}
+.employe1 button:hover{
+    color: black;
+}
+.community1 h1{
+ font-size: 60px;
+ font: weight 600px;
+ color: red;
+ font-style: italic;
+ margin-bottom: 30px;
+
+}
+.community1 p{
+ font-size: 20px;
+ font-weight: 500;
+ color: black;
+}
+.community1 ul li{
+ font-size: 20px;
+ font-weight: 400;
+ font-style: italic;
+ color: black;
+}
+.reg1 {
+    background-image: url('../image/backgroundimg.jpg');  /* Ensure the correct image path */
+    background-size: cover; /* Ensures the image covers the div */
+    background-position: center; /* Centers the image */
+    /* background-repeat: no-repeat; Prevents repeating */
+    /* color: white; Makes text readable */
+    /* padding: 100px 20px; Adjust padding for better spacing */
+    /* border-radius: 10px; Optional: Adds rounded corners */
+}
+.reg1 h1{
+ font-size: 70px;
+ font-weight: 600;
+ color: black;
+ font-style: italic;
+}
+.reg1 p{
+    font-size: 30px;
+    font-weight: 500;
+    color: black;
+    font-style: italic;
+}
+.reg1 button{
+background-color: #f00a0a;
+width: 10% ;
+height: 60px;
+border-radius: 50px;
+
+font-size: 25px;
+font-weight: 500;
+
+}
+.reg1 button:hover{
+    background-color: #0ebfd7; 
+    color: black;
+}
+.icons1 i {
+    font-size: 40px; /* Size badhane ke liye */
+    margin: 10px; /* Icons ke beech gap ke liye */
+}
+.footer3 {
+    margin-top: 70px;
+   padding-bottom: 40px;
+
+}
+.line1{
+    width: 100%;
+            height: 2px;
+            background-color: white;
+            margin-top: 10px;
+            margin-bottom: 5px;
+}
+.card1 h2{
+     font-size: 20px;
+     font-weight: 500;
+     
+}
+.card1:hover {
+    scale: 1.1;
+    border-radius: 40px;
+
+}
+.card1 h2:hover {
+ color: #f00a0a;
+
+}
+.card1  img{
+    margin: 8px;
+
+}
+.card1{
+    border-radius: 20px;
+}
+.regitraion1{
+   padding: 120px;
+}
+.regitraion1 {
+    background-image: url('../image/backgroundimg.jpg');  /* Ensure the correct image path */
+    background-size: cover; /* Ensures the image covers the div */
+    background-position: center; /* Centers the image */
+    background-repeat: no-repeat; 
+
+}
+
+/* contact us satrt */
+.contact-container {
+    background: white;
+    color: black;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+.form-control:focus {
+    border-color: #0072ff;
+    box-shadow: 0 0 10px rgba(0, 114, 255, 0.5);
+}
+.btn-custom {
+    background: #0072ff;
+    color: white;
+    border: none;
+}
+.btn-custom:hover {
+    background: #0056b3;
+}
+/* contact us page end */
+/* loginpage start */
+.regitraion2  {
+    padding: 120px;
+    background-image: url('../image/bacground2.jpg');  /* Ensure the correct image path */
+    background-size: cover; /* Ensures the image covers the div */
+    background-position: center; /* Centers the image */
+    background-repeat: no-repeat; 
+
+}
+/* login page end */
+.regitraion3  {
+    padding: 120px;
+    background-image: url('../image/back6.jpeg');  /* Ensure the correct image path */
+    background-size: cover; /* Ensures the image covers the div */
+    background-position: center; /* Centers the image */
+    background-repeat: no-repeat; 
+
+}
+.slide3{
+    margin-top: 95px;
+}
+/* mode start */
+
+.card {
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  
+    color: #333;
+    /* width: 100%; */
+    max-width: 450px;
+}
+.form-control {
+    background: #fff;
+    border: 1px solid #ddd;
+    color: #333;
+}
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+.btn-primary {
+    background: linear-gradient(45deg, #007bff, #00d4ff);
+    border: none;
+    transition: 0.3s;
+    font-weight: bold;
+}
+.btn-primary:hover {
+    background: linear-gradient(45deg, #0056b3, #009fcb);
+}
+.success-message {
+    display: none;
+    color: #28a745;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 15px;
+    text-align: center;
+}
+.error-message {
+    display: none;
+    color: #dc3545;
+    font-size: 1rem;
+    margin-top: 10px;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
